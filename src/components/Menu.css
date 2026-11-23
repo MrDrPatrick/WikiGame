@@ -1,0 +1,118 @@
+.menu {
+  max-width: 1000px; /* the column never gets wider than this */
+  margin: 2rem auto; /* 2rem above/below, auto splits the sides = centered */
+  padding: 2rem; /* breathing room between the edge and the content */
+  background: var(--card-bg);
+  border-radius: 12px; /* rounded corners */
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35); /* x, y, blur, color: lifts it off the page */
+
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.menu h1 {
+  margin: 0;
+  text-align: center;
+}
+
+.menu h2 {
+  margin: 0;
+  text-align: center;
+}
+
+.menu p {
+  margin: 0; /* flex gap handles spacing, so drop the default */
+  opacity: 0.8; /* makes the explanation text a bit quieter */
+  font-size: 0.9rem;
+}
+
+.menu-subtext {
+  font-size: 1.4rem;
+  text-align: center;
+}
+
+.menu-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* Wraps one setting plus its explanation, so they stay together */
+.menu-option {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+/* The explanation line. This beats the general ".menu p" rule because
+   it's a class selector, and classes are more specific than ".menu p". */
+.menu-hint {
+  margin: 0 0 0 0.25rem;
+  font-size: 0.8rem;
+  opacity: 0.65;
+  line-height: 1.4;
+}
+
+.menu-start {
+  margin-top: 1rem;
+  padding: 0.7rem 1rem;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+/* The two-column layout. 1fr 1fr = two equal-width columns. */
+.menu-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+  align-items: start; /* each column keeps its own height */
+}
+
+/* A column is just a vertical stack of sections */
+.menu-col {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+/* The "box" look: a slightly lighter panel with a thin border */
+.menu-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  padding: 1rem 1.25rem;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+}
+
+.menu-section h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+/* The mode description that matches the current Source selection */
+.menu-active {
+  opacity: 1;
+  color: var(--accent);
+}
+
+.menu-divider {
+  width: 100%;
+  border: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  margin: 0.25rem 0;
+}
+
+/* On narrow screens, stack into a single column */
+@media (max-width: 800px) {
+  .menu-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.menu-sub-hint {
+  color: #ffd166;
+  text-align: center;
+}

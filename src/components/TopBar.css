@@ -1,0 +1,27 @@
+.topbar {
+  position: sticky; /* scrolls normally until it hits top: 0, then sticks */
+  top: 0;
+  z-index: 100; /* draws above other content, like the blurred image */
+
+  display: flex;
+  justify-content: space-between; /* name on the left, info on the right */
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 1.25rem;
+
+  /* It needs its own background, or page content shows through it */
+  background: var(--card-bg);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+}
+
+.topbar-name {
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.topbar-info {
+  display: flex;
+  flex-wrap: wrap; /* wraps onto a second line on narrow screens */
+  gap: 1.25rem;
+  font-size: 0.9rem;
+}

@@ -1,0 +1,146 @@
+.over {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: var(--card-bg);
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+.over-title {
+  margin: 0;
+  text-align: center;
+}
+
+.over-score {
+  text-align: center;
+  font-size: 1.2rem;
+  margin: 0.5rem 0 0;
+}
+
+.over-divider {
+  border: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  margin: 1rem 0;
+}
+
+.over-round {
+  margin-bottom: 1.25rem;
+}
+
+.over-round h3 {
+  margin: 0 0 0.5rem;
+}
+
+.over-points {
+  font-weight: normal;
+  opacity: 0.7;
+}
+
+.over-tier {
+  display: flex; /* circle and text sit on one line */
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.35rem 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.over-tier a {
+  color: var(--accent);
+}
+
+/* The status colors: green for a correct tier, dimmed for tiers never reached */
+.over-correct {
+  font-weight: bold;
+}
+
+.over-unreached {
+  opacity: 0.6;
+}
+
+.over-buttons {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+.over-dot {
+  flex-shrink: 0; /* keeps the circle round if a long title wraps */
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+
+.over-correct .over-dot {
+  border-color: #5fd38d;
+  color: #5fd38d;
+}
+
+.over-missed .over-dot {
+  border-color: #ff8a8a;
+  color: #ff8a8a;
+}
+
+/* Not reached: the grey default border stays, and the whole row is dimmed */
+.over-unreached {
+  opacity: 0.6;
+}
+
+.over-credit {
+  margin: 1rem 0 0;
+  text-align: right; /* pushes it to the bottom-right of the card */
+  font-size: 0.75rem;
+  opacity: 0.6;
+}
+
+.over-credit a {
+  color: inherit; /* keeps it subtle instead of bright link blue */
+  text-decoration: underline;
+}
+
+/* margin-left: auto pushes the guesses to the right edge of the row */
+.over-guesses {
+  margin-left: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.35rem;
+  min-width: 0;
+}
+
+.over-chip {
+  padding: 0.1rem 0.5rem;
+  border: 1px solid;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  overflow-wrap: anywhere;
+}
+
+.over-chip-missed {
+  color: #ff8a8a;
+  border-color: #ff8a8a;
+}
+.over-chip-partial {
+  color: #6cb0ff;
+  border-color: #6cb0ff;
+}
+.over-chip-correct {
+  color: #5fd38d;
+  border-color: #5fd38d;
+}
+
+.over-error {
+  padding: 0.75rem 1rem;
+  border: 1px solid #ff8a8a;
+  border-radius: 8px;
+  background: rgba(255, 138, 138, 0.1);
+  color: #ff8a8a;
+  text-align: center;
+}

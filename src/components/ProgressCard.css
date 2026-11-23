@@ -1,0 +1,28 @@
+.progress {
+  padding: 1.25rem;
+  background: var(--card-bg);
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+.progress-title {
+  margin: 0 0 0.75rem;
+}
+
+.progress-row {
+  padding: 0.5rem 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+/* Highlights the tier you're on */
+.progress-current {
+  color: var(--accent);
+  font-weight: bold;
+}
+
+.progress-guesses {
+  font-size: 0.85rem;
+  font-weight: normal;
+  opacity: 0.7;
+  margin-top: 0.2rem;
+}

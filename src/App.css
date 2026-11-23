@@ -1,0 +1,13 @@
+:root {
+  --page-bg: #202122;
+  --card-bg: #101418;
+  --text: #e8ecf5;
+  --accent: #6c8cff;
+}
+
+body {
+  margin: 0;
+  background: var(--page-bg);
+  color: var(--text);
+  font-family: system-ui, sans-serif;
+}
