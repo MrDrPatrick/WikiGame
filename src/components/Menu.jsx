@@ -1,5 +1,5 @@
 import React from "react";
-import { categories } from "../constants";
+import { categories, categoryGroups } from "../constants";
 import "./Menu.css";
 
 export default function Menu({ settings, updateSetting, startGame }) {
@@ -69,10 +69,15 @@ export default function Menu({ settings, updateSetting, startGame }) {
                   <label className="menu-row">
                     Category:{" "}
                     <select value={settings.category} onChange={(e) => updateSetting("category", e.target.value)}>
-                      {categories.map((c) => (
-                        <option key={c.name} value={c.name}>
-                          {c.label}
-                        </option>
+                      {categoryGroups.map((g) => (
+                        // One heading per group, with that group's options inside it
+                        <optgroup key={g.group} label={g.group}>
+                          {g.items.map((c) => (
+                            <option key={c.name} value={c.name}>
+                              {c.label}
+                            </option>
+                          ))}
+                        </optgroup>
                       ))}
                     </select>
                   </label>
