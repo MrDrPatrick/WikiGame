@@ -22,6 +22,8 @@ export default function PlayScreen({ current, chain, shown, settings, round, loa
   const streak = settings.roundStyle === "streak";
   const lastTier = noMoreTiers || shown >= settings.tiers;
 
+  const canAutoFocus = window.matchMedia("(pointer: fine)").matches;
+
   return (
     <div className="play-layout">
       <div className="play-side">
@@ -75,7 +77,7 @@ export default function PlayScreen({ current, chain, shown, settings, round, loa
 
         {tierResult === null && (
           <form className="play-form" onSubmit={handleGuess}>
-            <input value={guess} onChange={(e) => setGuess(e.target.value)} placeholder="Type Guess Here..." maxLength={100} autoFocus />
+            <input value={guess} onChange={(e) => setGuess(e.target.value)} placeholder="Type Guess Here..." maxLength={100} autoFocus={canAutoFocus} />
             <button type="submit">Guess</button>
             <div className="play-actions">
               {/* Skip Tier is just nextTier, since it already resets the tier */}
