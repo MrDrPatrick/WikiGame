@@ -1,4 +1,6 @@
 .menu {
+  box-sizing: border-box;
+  width: calc(100% - 2rem);
   max-width: 1000px; /* the column never gets wider than this */
   margin: 2rem auto; /* 2rem above/below, auto splits the sides = centered */
   padding: 2rem; /* breathing room between the edge and the content */
@@ -109,6 +111,12 @@
 @media (max-width: 800px) {
   .menu-grid {
     grid-template-columns: 1fr;
+  }
+
+  .menu {
+    width: calc(100% - 1.5rem); /* 0.75rem each side, matching .play-layout on mobile */
+    padding: 1rem;
+    margin: 1rem auto;
   }
 }
 

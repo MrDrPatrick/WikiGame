@@ -1,4 +1,6 @@
 .over {
+  box-sizing: border-box;
+  width: calc(100% - 2rem);
   max-width: 1000px;
   margin: 2rem auto;
   padding: 2rem;
@@ -143,4 +145,12 @@
   background: rgba(255, 138, 138, 0.1);
   color: #ff8a8a;
   text-align: center;
+}
+
+@media (max-width: 800px) {
+  .over {
+    width: calc(100% - 1.5rem); /* 0.75rem each side, matching .play-layout on mobile */
+    padding: 1rem;
+    margin: 1rem auto;
+  }
 }
